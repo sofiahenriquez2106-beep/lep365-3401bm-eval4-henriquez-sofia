@@ -1,0 +1,23 @@
+REPORTE DE BIBlLIOTECA 
+Fecha y hora de generación: 2026-12-15 20:27:59
+Total de materiales: 15
+Total de páginas: 3692
+Top de autores: [com.example.biblioteca.AutorConteo[autor=Gabriel García Márquez, cantidad=3], com.example.biblioteca.AutorConteo[autor=Isabel Allende, cantidad=2], com.example.biblioteca.AutorConteo[autor=Jorge Luis Borges, cantidad=2], com.example.biblioteca.AutorConteo[autor=José María Arguedas, cantidad=1], com.example.biblioteca.AutorConteo[autor=Julio Cortázar, cantidad=1]]
+Resumen de disponibilidad: com.example.biblioteca.ResumenDisponibilidad[disponibles=7, prestados=3, noPrestables=5, porcentajePrestados=30.0]
+
+CATÁLOGO (Código | Título | Tipo)
+LIB-001 | Cien años de soledad | Libro
+LIB-002 | El amor en los tiempos del cólera | Libro
+LIB-003 | Crónica de una muerte anunciada | Libro
+LIB-004 | La casa de los espíritus | Libro
+LIB-005 | Eva Luna | Libro
+LIB-006 | Rayuela | Libro
+LIB-007 | Ficciones | Libro
+LIB-008 | El Aleph | Libro
+LIB-009 | Pedagogía del oprimido | Libro
+LIB-010 | Los ríos profundos | Libro
+REV-001 | Revista Semana | Revista
+REV-002 | National Geographic | Revista
+REV-003 | Muy Interesante | Revista
+REV-004 | Revista Credencial | Revista
+REV-005 | Ciencia Hoy | Revista
